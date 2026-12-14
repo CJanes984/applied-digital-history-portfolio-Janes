@@ -61,7 +61,7 @@ Nativity photograph test results: 96 Annunciation, 3 Nativity, 1 Crucifixion - P
 Compare the three results. Does the model continue to recognize the scene when line, color, texture, three-dimensional form, setting, and photographic realism differ from the woodcut training images? A correct result is evidence about this particular image, not proof that the model works across the entire medium.
 	The model seems to accurately decipher a crucifixion in a different media medium, but struggles to identify nativity scenes.
 •	a woodcut outside of the given subjects;
-woodcut: Noah’s Ark, predicted class: Annunciation, scores: 99 Annunciation, 1 Nativity, 99 Crucifixion
+woodcut: Noah’s Ark, predicted class: Annunciation, scores: 99 Annunciation, 1 Nativity, 0 Crucifixion
 Checkpoint 8: You have tested a painting, sculpture, photograph, and woodcut outside the trained classes and recorded all four results in your journal notes.
 √
 
